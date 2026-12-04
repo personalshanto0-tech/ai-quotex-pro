@@ -1,0 +1,6 @@
+{
+  "name": "AI Quotex Pro",
+  "description": "Bengali AI-assisted technical chart analysis, candlestick indicators, screenshot analyzer, signal WIN/LOSS tracker, and demo trading simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
